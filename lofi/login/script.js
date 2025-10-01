@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (username === 'admin' && password === 'admin123') {
             alert('Login Berhasil! Selamat datang, ' + username + '!');
             // Redirect ke halaman dashboard atau halaman utama aplikasi
-            window.location.href = 'dashboard.html'; // Contoh redirect
+            window.location.href = 'home_index.html'; // Contoh redirect
         } else {
             alert('Login Gagal! Username atau Password salah.');
         }

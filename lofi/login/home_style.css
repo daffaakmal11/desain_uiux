@@ -316,3 +316,50 @@ body {
         padding: 7px 12px;
     }
 }
+.notification-wrapper {
+  position: relative;
+}
+
+.notif-dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 280px;
+  z-index: 1000;
+  padding: 10px;
+}
+
+.notif-dropdown p {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary-color);
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.notif-dropdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.notif-dropdown ul li {
+  font-size: 13px;
+  color: var(--text-dark);
+  padding: 6px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.notif-dropdown ul li:last-child {
+  border-bottom: none;
+}
+
+.notif-dropdown.active {
+  display: block;
+}
